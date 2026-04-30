@@ -21,6 +21,7 @@ app.get("/redirect", (req, res) => {
 // Auth bypass
 app.get("/admin", (req, res) => {
   if (req.query.isAdmin === "true") {
+    console.log("Admin access granted");
     res.send("Welcome admin");
   } else {
     res.send("Access denied");
